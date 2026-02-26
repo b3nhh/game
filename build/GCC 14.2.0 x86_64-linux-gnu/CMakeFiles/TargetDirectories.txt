@@ -1,0 +1,3 @@
+/home/bhenry/Documents/cpp projects/project32/build/GCC 14.2.0 x86_64-linux-gnu/CMakeFiles/project32.dir
+/home/bhenry/Documents/cpp projects/project32/build/GCC 14.2.0 x86_64-linux-gnu/CMakeFiles/edit_cache.dir
+/home/bhenry/Documents/cpp projects/project32/build/GCC 14.2.0 x86_64-linux-gnu/CMakeFiles/rebuild_cache.dir
